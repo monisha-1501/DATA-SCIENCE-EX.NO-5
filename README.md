@@ -149,6 +149,17 @@ ax.set_title('Box Plot')
 
 <img width="747" height="597" alt="image" src="https://github.com/user-attachments/assets/e6f63a6a-65e8-4602-a06c-b38e06ea6843" />
 
+# Summary:
+This program uses the Matplotlib library in Python to perform different data visualization techniques. It creates various plots to represent data graphically and understand patterns, trends and distributions.
+
+The following visualizations are implemented:
+1. Line Plot: Shows changes in data using lines.
+2. Scatter Plot: Displays the relationship between two variables.
+3. Pie Chart: Represents data as percentages or proportions.
+4. Area Chart: Shows trends using filled areas.
+5. Bar Chart: Compares values across different categories.
+6. Histogram: Displays the frequency distribution of data.
+7. Box Plot: Shows data distribution, median, quartiles and outliers.
 
 # Result:
 Thus, all the data visualization techniques of matplotlib has been implemented.
